@@ -128,8 +128,6 @@ The findings show why treating all customers alike may not be the best approach.
 
 ## Connect
 
-I'm always happy to connect with people working in data, analytics, and business intelligence.
-
 - **GitHub:** [C-Saha958](https://github.com/C-Saha958)
 
 ---
