@@ -1,6 +1,6 @@
  <div align="center">
 
-### Hi, I'm Chayan Saha 👋
+# Hi, I'm Chayan Saha 👋
 
 ### DATA ANALYST
 
@@ -50,7 +50,7 @@ I'm currently building projects around customer behaviour, e-commerce, and busin
 
 ## Projects
 
-### 01. E-commerce Funnel & Cart Abandonment Analytics | [↗ View Project](https://github.com/C-Saha958/ecommerce-funnel-cart-analytics)
+### 01. E-commerce Funnel & Cart Abandonment Analytics | [View Project](https://github.com/C-Saha958/ecommerce-product-funnel-analytics.git)
 
 **Understanding the journey from product discovery to purchase**
 
@@ -69,7 +69,7 @@ The analysis helped highlight where customers were dropping out and which produc
 
 ---
 
-### 02. DataCo Shipment & Fulfillment Performance Analytics | [↗ View Project](https://github.com/C-Saha958/dataco-shipment-fulfillment-analytics)
+### 02. DataCo Shipment & Fulfillment Performance Analytics | [View Project](https://github.com/C-Saha958/shipment-timing-order-fulfillment-analytics)
 
 **Taking a closer look at delivery performance**
 
@@ -88,7 +88,7 @@ The results showed that delivery performance varied considerably across shipping
 
 ---
 
-### 03. Customer Segmentation Using RFM Analysis | [↗ View Project](https://github.com/C-Saha958/customer_segmentation_RFM_analysis)
+### 03. Customer Segmentation Using RFM Analysis | [View Project](https://github.com/C-Saha958/customer_segmentation_RFM_analysis)
 
 **Making sense of customer purchasing behaviour**
 
