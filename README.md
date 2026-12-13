@@ -96,7 +96,7 @@ An interesting finding was that the shipping class with the highest miss rate wa
 
 ---
 
-### 03. Customer Segmentation Using RFM Analysis | [↗ View Project](https://github.com/C-Saha958/customer_segmentation_RFM_analysis)
+### 03. Customer Segmentation Using RFM Analysis | [View Project](https://github.com/C-Saha958/customer_segmentation_RFM_analysis)
 
 **Which customers bring the most value, and which ones are at risk of becoming inactive?**
 
