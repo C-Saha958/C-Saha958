@@ -52,20 +52,23 @@ I'm currently building projects around customer behaviour, e-commerce, and busin
 
 ### 01. E-commerce Funnel & Cart Abandonment Analytics | [View Project](https://github.com/C-Saha958/ecommerce-product-funnel-analytics.git)
 
-**Why do shoppers leave without completing a purchase?**
+**Understanding where shoppers drop off before completing a purchase**
 
-An online retailer may attract plenty of product views and cart activity, but that doesn't necessarily translate into orders. I wanted to understand where customers were dropping out of the shopping journey and what happened to products they added to their carts.
+An online cosmetics retailer wants to understand why customer shopping activity doesn't always lead to a purchase. I set out to examine where shoppers leave the buying journey, what happens to products added to carts, and whether purchasing behaviour differs across product price groups.
 
-Using over 3.53 million e-commerce events, I analysed the shopping funnel, measured conversion between stages, and examined cart outcomes across different product price groups.
+Using over **3.53 million e-commerce events**, I analysed 839,865 identifiable sessions, measured conversion across shopping stages, and examined cart outcomes at the product-session level.
 
 **Key findings:**
 
-- Only **14.93%** of identifiable product-view sessions progressed to cart activity.
-- The overall view-to-purchase conversion rate was **2.36%**.
-- **66.81%** of classified cart product-session combinations represented unconverted cart intent.
-- High-priced products accounted for **69.36%** of the estimated unconverted cart value.
+- Only **14.93%** of product-view sessions progressed to cart activity.
+- Just **15.83%** of sessions that reached the cart stage resulted in a subsequent purchase.
+- Overall view-to-purchase conversion stood at **2.36%**.
+- **66.81%** of classified cart product-session combinations had no subsequent recorded purchase or removal.
+- High-priced products accounted for **69.36%** of estimated unconverted cart-intent value.
 
-The biggest drop-off occurred between viewing a product and adding it to the cart. High-priced products also represented a substantial share of unconverted cart value, making both areas worth investigating further.
+The largest drop-off occurred between product viewing and cart addition. The analysis also showed that the Medium price group had the lowest purchase rate, while High-priced products accounted for most of the estimated unconverted cart value.
+
+These findings provide a starting point for investigating the product-discovery experience, price-group differences, and high-value cart journeys.
 
 **Tools:** PostgreSQL · SQL · Python · Pandas · Power BI
 
@@ -93,25 +96,24 @@ An interesting finding was that the shipping class with the highest miss rate wa
 
 ---
 
-### 03. Customer Segmentation Using RFM Analysis | [View Project](https://github.com/C-Saha958/customer_segmentation_RFM_analysis)
+### 03. Customer Segmentation Using RFM Analysis | [↗ View Project](https://github.com/C-Saha958/customer_segmentation_RFM_analysis)
 
-**Which customers are most valuable, and which ones may need attention?**
+**Which customers bring the most value, and which ones are at risk of becoming inactive?**
 
-Customers contribute to a business in different ways. Some purchase frequently, some spend more, while others may have stopped purchasing altogether. Looking at total sales alone doesn't reveal these differences.
+A retail business may have plenty of transaction data but still lack a clear picture of its most valuable customers and those who haven't purchased in a while. I used RFM analysis to understand customer purchasing behaviour and identify groups that may need different levels of attention.
 
-For this project, I used Recency, Frequency, and Monetary (RFM) analysis to understand customer purchasing behaviour and group customers based on their transaction history.
+The analysis covered **5,868 customers** using Recency, Frequency, and Monetary values to create seven customer segments.
 
-**Analysis included:**
+**Key findings:**
 
-- Calculating how recently each customer made a purchase.
-- Measuring how frequently customers placed orders.
-- Comparing customers based on their total spending.
-- Combining the three measures to assign RFM scores and create customer segments.
-- Examining differences in purchasing behaviour across segments.
+- **38.1%** of customers fell into the At Risk and Lost segments.
+- **22%** of customers were classified as Champions.
+- The Lost segment contained **1,503 customers**, compared with 734 in the At Risk segment.
+- Champions had an average purchase recency of just **19.14 days**, compared with **456.08 days** for Lost Customers.
 
-The resulting segments help distinguish regular and high-value customers from those who may be becoming inactive. This gives businesses a basis for planning customer retention and re-engagement strategies.
+The findings show why treating all customers alike may not be the best approach. Customers with strong purchasing histories may be worth retaining, while previously active customers who have become inactive may be candidates for targeted reactivation.
 
-**Tools:** Python · Pandas · SQL · PostgreSQL · RFM Analysis
+**Tools:** Python · Pandas · PostgreSQL · SQL · Power BI
 
 ---
 
