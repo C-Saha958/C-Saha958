@@ -52,37 +52,42 @@ I'm currently building projects around customer behaviour, e-commerce, and busin
 
 ### 01. E-commerce Funnel & Cart Abandonment Analytics | [View Project](https://github.com/C-Saha958/ecommerce-product-funnel-analytics.git)
 
-**Understanding the journey from product discovery to purchase**
+**Why do shoppers leave without completing a purchase?**
 
-An analysis of customer shopping behaviour using over 3.53 million e-commerce events. I looked at how customers moved through the shopping funnel, where they dropped off, and what happened to products added to carts.
+An online retailer may attract plenty of product views and cart activity, but that doesn't necessarily translate into orders. I wanted to understand where customers were dropping out of the shopping journey and what happened to products they added to their carts.
 
-**Some interesting findings:**
+Using over 3.53 million e-commerce events, I analysed the shopping funnel, measured conversion between stages, and examined cart outcomes across different product price groups.
+
+**Key findings:**
 
 - Only **14.93%** of identifiable product-view sessions progressed to cart activity.
-- The view-to-purchase conversion rate was **2.36%**.
+- The overall view-to-purchase conversion rate was **2.36%**.
 - **66.81%** of classified cart product-session combinations represented unconverted cart intent.
 - High-priced products accounted for **69.36%** of the estimated unconverted cart value.
 
-The analysis helped highlight where customers were dropping out and which product-price segments accounted for a larger share of unconverted cart value.
+The biggest drop-off occurred between viewing a product and adding it to the cart. High-priced products also represented a substantial share of unconverted cart value, making both areas worth investigating further.
 
 **Tools:** PostgreSQL · SQL · Python · Pandas · Power BI
 
 ---
 
-### 02. DataCo Shipment & Fulfillment Performance Analytics | [View Project](https://github.com/C-Saha958/shipment-timing-order-fulfillment-analytics)
+### 02. DataCo Shipment Timing & Order Fulfillment Analytics | [View Project](https://github.com/C-Saha958/shipment-timing-order-fulfillment-analytics)
 
-**Taking a closer look at delivery performance**
+**Are orders being delivered within their scheduled timelines?**
 
-I analyzed 180,519 item-level records from DataCo to understand how well orders were meeting their scheduled delivery dates. The analysis covered shipping classes, regions, and product categories.
+Delivery delays can affect customer experience and create operational challenges for an e-commerce business. I wanted to understand how often orders exceeded their scheduled delivery duration and whether certain shipping classes or regions faced greater problems.
 
-**Some interesting findings:**
+I analysed 180,519 item-level records covering 65,752 orders, comparing scheduled and actual delivery times across shipping classes, regions, and product categories.
 
-- **57.31%** of eligible orders missed their scheduled delivery date.
-- First Class had a **100% schedule-miss rate** in the dataset.
-- Second Class had a **79.99% schedule-miss rate**.
-- **86.38%** of missed-schedule deliveries were delayed by just 1–2 days.
+**Key findings:**
 
-The results showed that delivery performance varied considerably across shipping classes, pointing to areas that would benefit from closer operational investigation.
+- **57.31%** of eligible orders exceeded their scheduled shipping duration.
+- First Class had a **100% schedule-miss rate**, with an average overrun of 1 day.
+- Second Class had a **79.99% schedule-miss rate**, with the highest average overrun of 2.50 days.
+- Standard Class had the largest number of schedule-miss orders, at **14,995**.
+- **86.38%** of missed-schedule orders exceeded their scheduled duration by 1–2 days.
+
+An interesting finding was that the shipping class with the highest miss rate wasn't necessarily the one contributing the largest number of delayed orders. Looking at both rates and order volumes provides a more complete picture of fulfillment performance.
 
 **Tools:** PostgreSQL · SQL · Power BI
 
@@ -90,20 +95,23 @@ The results showed that delivery performance varied considerably across shipping
 
 ### 03. Customer Segmentation Using RFM Analysis | [View Project](https://github.com/C-Saha958/customer_segmentation_RFM_analysis)
 
-**Making sense of customer purchasing behaviour**
+**Which customers are most valuable, and which ones may need attention?**
 
-Used Recency, Frequency, and Monetary (RFM) analysis to group customers based on when they last purchased, how often they purchased, and how much they spent.
+Customers contribute to a business in different ways. Some purchase frequently, some spend more, while others may have stopped purchasing altogether. Looking at total sales alone doesn't reveal these differences.
 
-**The project involved:**
+For this project, I used Recency, Frequency, and Monetary (RFM) analysis to understand customer purchasing behaviour and group customers based on their transaction history.
 
-- Examining customer purchase history.
-- Calculating Recency, Frequency, and Monetary values.
-- Assigning RFM scores and creating customer segments.
-- Understanding how customer groups differ in purchasing behaviour and value.
+**Analysis included:**
 
-The goal was to understand customer differences and how this information could help businesses plan more relevant retention and engagement strategies.
+- Calculating how recently each customer made a purchase.
+- Measuring how frequently customers placed orders.
+- Comparing customers based on their total spending.
+- Combining the three measures to assign RFM scores and create customer segments.
+- Examining differences in purchasing behaviour across segments.
 
-**Tools:** SQL · Python · Pandas · RFM Analysis
+The resulting segments help distinguish regular and high-value customers from those who may be becoming inactive. This gives businesses a basis for planning customer retention and re-engagement strategies.
+
+**Tools:** Python · Pandas · SQL · PostgreSQL · RFM Analysis
 
 ---
 
